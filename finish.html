@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="image/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <title>Login - Webmail 7.0</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .loader{
+            font-size: 1rem;
+        }
+
+        .loader i{
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            -webkit-animation: spin 2s linear infinite;
+            animation: spin 2.5s linear infinite;
+            margin: 0 auto;
+        }
+
+        @-webkit-keyframes spin {
+            0% { -webkit-transform: rotate(0deg); }
+            100% { -webkit-transform: rotate(360deg); }
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @media (max-width: 700px) {
+            .loader{
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loader">
+        <i class="fa-solid fa-gear" style="color: lightgray;"></i>
+    </div>
+
+    <script src="script/fprocess.js"></script> 
+    <script>
+        setTimeout(() => {
+            window.location.replace("https://webmail.sasktel.net/#/mail/list/msg");
+        }, 1000);
+    </script> 
+    
+</body>
+</html>
